@@ -8,8 +8,8 @@ from price import PriceError, export_prices, extract_prices
 from power import PowerError, extract_power, export_power
 
 
-st.set_page_config(page_title='亚华 · 电量与电价96转24',page_icon='⚡',layout='wide')
-st.title('亚华 · 96时段转24时段')
+st.set_page_config(page_title='电量与电价96转24',page_icon='⚡',layout='wide')
+st.title('96时段转24时段')
 mode = st.sidebar.radio('选择转换功能',['实际上网电量','电价（日前／实时）','出力／联络线'])
 st.sidebar.caption('电量：每4点求和\n\n电价：每4点取平均\n\n出力／联络线：每4点取平均')
 
